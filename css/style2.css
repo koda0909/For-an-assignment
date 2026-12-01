@@ -1,0 +1,118 @@
+/* 전체 페이지 기본 설정 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f4f8;
+  color: #333;
+  line-height: 1.7;
+}
+
+/* 상단 메뉴 */
+header {
+  background-color: #26354a;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+nav h2 {
+  margin: 5px;
+}
+
+nav ul {
+  padding: 0;
+  margin: 20px 0 0;
+}
+
+nav a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  margin: 8px 12px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #80d8ff;
+}
+
+/* 메인 영역 */
+main {
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* 제목 */
+main h1 {
+  color: #26354a;
+  border-bottom: 2px solid #dce3ec;
+  padding-bottom: 10px;
+  margin-top: 35px;
+}
+
+main h2 {
+  color: #42658c;
+}
+
+/* 프로필 영역 */
+blockquote {
+  background-color: #f5f8fc;
+  border-left: 5px solid #42658c;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+/* 프로필 사진 */
+img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #dce3ec;
+}
+
+/* 관심사 목록 */
+li {
+  padding: 5px;
+}
+
+/* 강조 표시 */
+mark {
+  background-color: #ffe58a;
+  padding: 3px 6px;
+  border-radius: 4px;
+}
+
+/* 이메일 */
+address a {
+  color: #42658c;
+  text-decoration: none;
+}
+
+address a:hover {
+  text-decoration: underline;
+}
+
+/* 구분선 */
+hr {
+  border: none;
+  border-top: 1px solid #dce3ec;
+  margin: 20px 0;
+}
+
+/* 저작권 */
+main > p:last-child {
+  text-align: center;
+  color: #888;
+  font-size: 14px;
+  margin-top: 40px;
+}
