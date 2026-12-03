@@ -1,3 +1,5 @@
+5번 문제 — 요금 규칙을 함수로 나누기
+
 // 1. 호이스팅 확인
 console.log("호이스팅 확인:", getBaseFee(17) + "원");
 
@@ -62,3 +64,12 @@ console.log(
   "정우주:",
   calcFee("abc", "월", false, false) ?? "나이를 확인해 주세요",
 );
+
+6번 문제 — 객체 배열과 콜백으로 명단 처리하기
+
+const members = [
+    { name: "이수영", ageText: "17", day: "토", isMember: true, hasCoupon: true}
+    { name: "김칸트", ageText: "30", day: "화", isMember: true, hasCoupon: false}
+    { name: "박건강", ageText: "70", day: "일", isMember: false, hasCoupon: true}
+    { name: "최하늘", ageText: "45", day: "수", isMember: false, hasCoupon: false}
+]
